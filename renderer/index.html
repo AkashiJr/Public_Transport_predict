@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" />
+    <title>Public Transport Arrival Prediction app</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Public Transport Arrival</h1>
+        <select id="stopId">
+            <option value="">-- Select Stop ID --</option>
+            <option value="18492910339410B1">CHUK YUEN ESTATE BUS TERMINUS</option>
+            <option value="9ED7E93749ABAE67">RAINBOW PRIMARY SCHOOL</option>
+            <option value="9583BCF159B682BA">MA CHAI HANG RECREATION GROUND</option>
+            <option value="D360B3EBF155C15A">MORSE PARK</option>
+            <option value="713BF17AF24FE4DA">MORSE PARK SPORTS CENTRE</option>
+            <option value="7C4E16F4A138B142">WAI TUNG HOUSE</option>
+            <option value="A47333D8B495F77D">YING TUNG HOUSE</option>
+            <option value="946C74E30100FE80">KOWLOON WALLED CITY PARK</option>
+            <option value="C8203D267CECF949">CARPENTER ROAD</option>
+            <option value="DB581AD59964EA41">PRINCE EDWARD ROAD WEST</option>
+        </select>
+        <button onclick="getTransport()">Get Arrival</button>
+        <div class="result">
+            <p id="arrival">Arrival Time: -</p>
+            <p id="eta">Departure: -</p>
+        </div>
+        <div class="buttons">
+            <button onclick="addFavourite()">Add Favourite</button>
+            <button onclick="goFavourite()">View Favourites</button>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
